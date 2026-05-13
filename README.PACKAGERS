@@ -6,5 +6,6 @@ libkmahjongg-devel
 "kf6-*"
 
 
-build ```mkdir build && cd build && make -j$(nproc)```
+build ```mkdir build && cd build && cmake .. ```
+```make -j$(nproc)```
 
